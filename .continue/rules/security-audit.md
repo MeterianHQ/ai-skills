@@ -29,6 +29,17 @@ Always use the following mapping to determine the `language` parameter:
 | `project.clj`, `deps.edn` | `clojure` |
 | `Package.swift`, `Package.resolved` | `swift` |
 
+## If the CLI Cannot Run
+
+This rule applies to all modes. If an `npx @meterian/cli` command is denied, blocked, or fails:
+
+1. If the failure is temporary (for example, a network timeout), retry the command once.
+2. If the command still does not run, stop. Do not continue with the current mode.
+3. Output: "⚠️ The Meterian audit did not run: <reason>. There are no scan results."
+4. Tell the user how to correct the problem: approve the `npx @meterian/cli` command, install Node.js 18+, or check the network connection.
+
+Do not use web search, other audit tools, or your own knowledge as a replacement for the CLI output. Do not list vulnerabilities, safe versions, or fixes from those sources. Do not output the report table or a "no vulnerabilities" message. An incomplete report can hide vulnerabilities and recommend versions that are still vulnerable.
+
 ## Mode A — Full Dependency Audit
 
 When asked to audit, scan, or check all dependencies:
