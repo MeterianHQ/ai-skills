@@ -6,13 +6,13 @@ Not sure which integration to use? Pick based on your setup.
 
 ## I use an AI coding assistant
 
-**Claude Code, Cursor, GitHub Copilot, Windsurf, Cline, Aider, Continue.dev, Gemini CLI, or Codex CLI?**
+**Claude Code, Cursor, GitHub Copilot, Windsurf, Cline, Aider, Continue.dev, Gemini CLI, Codex CLI, or Kiro?**
 
 → Use **[AI Skills](skills/index.md)**.
 
 The skill is a set of instructions that teaches your coding assistant to invoke
-the Meterian CLI automatically. Once installed, it runs when you open a manifest
-file and surfaces vulnerabilities inline, without leaving your editor.
+the Meterian CLI. Once installed, ask "audit my dependencies" and the assistant
+reports vulnerabilities inline, without leaving your editor.
 
 **Prerequisite:** Node.js 18+ must be available in the terminal where your AI tool runs
 (the skill invokes `npx @meterian/cli` under the hood).

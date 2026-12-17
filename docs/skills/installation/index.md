@@ -13,6 +13,7 @@ Choose your AI coding assistant:
 | [Continue.dev](continue.md) | VS Code / JetBrains | Copy rules directory |
 | [Gemini CLI](gemini.md) | CLI | Copy two files |
 | [Codex CLI](codex.md) | CLI | Copy `AGENTS.md` |
+| [Kiro](kiro.md) | IDE / CLI | Import from GitHub, or copy `skills/` |
 
 **Prerequisite for all tools:** Node.js 18+ must be available in the terminal
 where your AI tool runs.

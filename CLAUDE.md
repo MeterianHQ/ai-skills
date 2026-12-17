@@ -31,6 +31,7 @@ Skill identifiers follow the format `plugin-name:skill-name`:
 | Gemini CLI | `GEMINI.md` + `gemini-extension.json` | `@` includes pointing to `skills/` |
 | Codex CLI | `AGENTS.md` | `@` includes pointing to `skills/` |
 | Cursor | `.cursor-plugin/plugin.json` | Plugin manifest only; skill content from `skills/` |
+| Kiro | `skills/*/SKILL.md` | Used directly; users import the GitHub folder URLs or copy to `.kiro/skills/` |
 | Tessl | `tessl/*/SKILL.md` + `tessl/*/tile.json` | Independent copies, tessl-optimised; see `tessl/CLAUDE.md` |
 
 When editing skill content, **propagate changes to all tool-specific files** — particularly `.windsurf/rules/`, `.continue/rules/`, and `.github/copilot-instructions.md`, which contain adapted copies rather than includes.

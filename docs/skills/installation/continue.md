@@ -11,5 +11,10 @@ Continue reads rule files from `.continue/rules/` and applies them based on the
 
 ## Verify
 
-Open a manifest file in VS Code or JetBrains with Continue active. The Security
-Audit skill should trigger automatically.
+Ask Continue:
+
+```
+Audit my dependencies for vulnerabilities.
+```
+
+Continue should invoke the Meterian CLI and return a vulnerability report.

@@ -9,7 +9,7 @@ Security vulnerability scanning and reachability analysis skills for AI coding a
 ### `meterian:security-audit`
 Audit open-source dependencies for vulnerabilities across all supported ecosystems (npm, pip, Maven, Gradle, Cargo, Composer, Bundler, Go modules, NuGet, Conan, pub/Flutter, Leiningen, Swift PM).
 
-Triggers automatically when you open or modify a manifest file (`package.json`, `requirements.txt`, `pom.xml`, `Cargo.toml`, etc.)
+To start it, ask your assistant "audit my dependencies". When you ask your assistant to read or change a manifest file (`package.json`, `requirements.txt`, `pom.xml`, `Cargo.toml`, etc.), it can also start an audit, but this is not guaranteed.
 
 ### `meterian:reachability-analysis`
 After an audit, determine which vulnerable dependencies are actually reachable and exploitable in your application source code. Uses a 6-step workflow: enrich via CLI, identify entry points, search usage patterns, trace call paths, classify findings, and assign priority.
@@ -94,6 +94,22 @@ Copy `AGENTS.md` to your project root. Like `GEMINI.md`, this is a skill deliver
 cp AGENTS.md your-project/
 ```
 
+### Kiro
+
+Kiro reads the files in `skills/` without changes. Install both skills, because each skill uses the other.
+
+In the Kiro IDE, open **Agent Steering & Skills**, click **+**, and select **Import a skill**. Import each URL separately:
+
+- `https://github.com/MeterianHQ/ai-skills/tree/main/skills/security-audit`
+- `https://github.com/MeterianHQ/ai-skills/tree/main/skills/reachability-analysis`
+
+For the Kiro CLI, copy both folders into your project:
+
+```bash
+mkdir -p your-project/.kiro/skills
+cp -r skills/security-audit skills/reachability-analysis your-project/.kiro/skills/
+```
+
 ## Prerequisite
 
 Node.js 18+ must be available in the terminal. The skills invoke `npx @meterian/cli` (fetched automatically — no global install required).
@@ -108,7 +124,7 @@ npm install -g @meterian/cli
 
 ```
 ai-skills/
-  skills/                          # shared skill content
+  skills/                          # shared skill content (Kiro uses it directly)
     security-audit/SKILL.md
     reachability-analysis/SKILL.md
   .claude-plugin/

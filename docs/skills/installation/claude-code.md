@@ -8,8 +8,8 @@ Run these two commands in Claude Code:
 /reload-plugins
 ```
 
-That's it. The skills activate immediately. Open any manifest file to trigger
-the Security Audit, or type `/meterian-security-audit` to run it manually.
+That's it. The skills activate immediately. Ask "audit my dependencies" to
+start the Security Audit, or type `/meterian:security-audit`.
 
 ## Verify
 

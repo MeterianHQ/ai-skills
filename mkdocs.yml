@@ -82,6 +82,7 @@ nav:
       - Continue.dev: skills/installation/continue.md
       - Gemini CLI: skills/installation/gemini.md
       - Codex CLI: skills/installation/codex.md
+      - Kiro: skills/installation/kiro.md
   - MCP Server:
     - Overview: mcp/index.md
     - Tools Reference: mcp/tools.md

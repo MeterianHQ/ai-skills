@@ -9,11 +9,11 @@ hide:
 # Your AI coding assistant, now security-aware
 
 Meterian teaches your AI tools to scan dependencies and suggest safe upgrades —
-inline, as you work. Supports 9 AI assistants and any MCP-compatible client.
+inline, as you work. Supports 10 AI assistants and any MCP-compatible client.
 Covers 12+ ecosystems.
 
 <div class="hero-badges" markdown>
-`@meterian/cli` &nbsp;&nbsp; `@meterian/mcp` &nbsp;&nbsp; `9 AI tools supported`
+`@meterian/cli` &nbsp;&nbsp; `@meterian/mcp` &nbsp;&nbsp; `10 AI tools supported`
 </div>
 </div>
 
@@ -41,9 +41,9 @@ Three ways to add Meterian security to your workflow — pick the one that fits 
 
     ---
 
-    Your AI coding assistant automatically scans dependencies and suggests fixes —
-    inline, as you work. Supports 9 tools including Claude Code, Cursor, and
-    GitHub Copilot. Triggers automatically when you open a manifest file.
+    Your AI coding assistant scans dependencies and suggests fixes — inline, as
+    you work. Supports 10 tools including Claude Code, Cursor, and GitHub
+    Copilot. Ask "audit my dependencies" to start a scan.
 
     ```
     meterian:security-audit
@@ -78,7 +78,7 @@ assistant to invoke it, so no separate network connection is needed.
 graph TD
     DB[Meterian Kiwi database] --> CLI["@meterian/cli"]
     DB --> MCP["MCP Server · @meterian/mcp<br/>JSON-RPC 2.0 / MCP<br/>Any MCP-compatible client"]
-    CLI --> AI["AI Skills<br/>npx @meterian/cli<br/>9 coding assistants"]
+    CLI --> AI["AI Skills<br/>npx @meterian/cli<br/>10 coding assistants"]
 ```
 
 ## Supported ecosystems
