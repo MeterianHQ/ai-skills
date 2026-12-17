@@ -3,7 +3,7 @@ name: security-audit
 description: Use when auditing project dependencies for vulnerabilities, answering "is [library] [version] safe?" questions, or remediating vulnerable libraries. Also activates automatically when the user opens or modifies a manifest file (package.json, package-lock.json, yarn.lock, pnpm-lock.yaml, requirements.txt, pom.xml, Cargo.toml, go.mod, Gemfile, composer.json, build.gradle, *.csproj, pubspec.yaml, conanfile.txt, conanfile.py, project.clj, deps.edn, Package.swift, pubspec.lock, Package.resolved, Gemfile.lock, poetry.lock, uv.lock, Cargo.lock, composer.lock).
 metadata:
   short-description: Audit dependencies for vulnerabilities and get remediation advice
-  version: 1.0.2
+  version: 1.1.0
 ---
 
 # Meterian Security Audit
@@ -29,6 +29,17 @@ Always use the following mapping to determine the `language` parameter:
 | `pubspec.yaml`, `pubspec.lock` | `dart` |
 | `project.clj`, `deps.edn` | `clojure` |
 | `Package.swift`, `Package.resolved` | `swift` |
+
+## If the CLI Cannot Run
+
+This rule applies to all modes. If an `npx @meterian/cli` command is denied, blocked, or fails:
+
+1. If the failure is temporary (for example, a network timeout), retry the command once.
+2. If the command still does not run, stop. Do not continue with the current mode.
+3. Output: "⚠️ The Meterian audit did not run: <reason>. There are no scan results."
+4. Tell the user how to correct the problem: approve the `npx @meterian/cli` command, install Node.js 18+, or check the network connection.
+
+Do not use web search, other audit tools, or your own knowledge as a replacement for the CLI output. Do not list vulnerabilities, safe versions, or fixes from those sources. Do not output the report table or a "no vulnerabilities" message. An incomplete report can hide vulnerabilities and recommend versions that are still vulnerable.
 
 ## Mode A — Full Dependency Audit
 
