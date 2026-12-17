@@ -12,5 +12,10 @@ from the `skills/` directory.
 
 ## Verify
 
-Open a manifest file in VS Code with Cline active. The Security Audit skill
-should trigger automatically.
+Ask Cline:
+
+```
+Audit my dependencies for vulnerabilities.
+```
+
+Cline should invoke the Meterian CLI and return a vulnerability report.

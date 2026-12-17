@@ -17,4 +17,10 @@ Windsurf picks up rules from `.windsurf/rules/` automatically on next reload.
 
 ## Verify
 
-Open a manifest file in Windsurf. The Security Audit skill should trigger.
+Ask Windsurf:
+
+```
+Audit my dependencies for vulnerabilities.
+```
+
+Windsurf should invoke the Meterian CLI and return a vulnerability report.

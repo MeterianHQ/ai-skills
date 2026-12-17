@@ -8,12 +8,14 @@ account required.
 
 When you install a Meterian skill, your AI assistant gains two new capabilities:
 
-1. **Automatic scanning** — the skill triggers when you open or modify a manifest
-   file (`package.json`, `pom.xml`, `Cargo.toml`, etc.) and runs a full dependency
-   audit in the background.
+1. **Dependency audits** — ask "audit my dependencies" and the assistant scans
+   the manifest files in your project (`package.json`, `pom.xml`, `Cargo.toml`, etc.).
 
 2. **On-demand queries** — you can ask your assistant questions like
    "Is lodash 4.17.15 safe?" or "Fix all my vulnerable dependencies."
+
+When you ask your assistant to read or change a manifest file, it can also start
+an audit. This is not guaranteed. To be sure, ask "audit my dependencies".
 
 Under the hood, the skill instructs the assistant to run `npx @meterian/cli`
 commands and format the results as a readable report.
@@ -22,7 +24,7 @@ commands and format the results as a readable report.
 
 | Skill | Trigger |
 |-------|---------|
-| [Security Audit](security-audit.md) | Opens/modifies any manifest file, or ask "audit my dependencies" |
+| [Security Audit](security-audit.md) | Ask "audit my dependencies"; can also start when the assistant reads or changes a manifest file |
 | [Reachability Analysis](reachability-analysis.md) | After a security audit finds vulnerabilities |
 
 ## Supported AI tools
@@ -38,6 +40,7 @@ commands and format the results as a readable report.
 | [Continue.dev](installation/continue.md) | Copy rules directory |
 | [Gemini CLI](installation/gemini.md) | Copy extension files |
 | [Codex CLI](installation/codex.md) | Copy `AGENTS.md` |
+| [Kiro](installation/kiro.md) | Import from GitHub, or copy `skills/` |
 
 ## Prerequisite
 

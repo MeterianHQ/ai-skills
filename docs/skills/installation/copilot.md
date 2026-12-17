@@ -18,7 +18,7 @@ GitHub Copilot reads `.github/copilot-instructions.md` automatically. No restart
 
 ## Verify
 
-Open a manifest file in VS Code with Copilot active, or ask Copilot:
+Ask Copilot:
 
 ```
 Audit my dependencies for vulnerabilities.

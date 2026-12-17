@@ -11,5 +11,10 @@ install the skills automatically.
 
 ## Verify
 
-Open any `package.json`, `pom.xml`, or other manifest file. Cursor should
-invoke the `meterian:security-audit` skill and begin scanning.
+Ask Cursor:
+
+```
+Audit my dependencies for vulnerabilities.
+```
+
+Cursor should invoke the Meterian CLI and return a vulnerability report.

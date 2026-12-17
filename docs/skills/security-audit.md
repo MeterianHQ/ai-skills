@@ -7,8 +7,7 @@ for known vulnerabilities and offers to fix them.
 
 ### Mode A — Full project audit
 
-When you ask "audit my dependencies", "scan this project", or simply open a
-manifest file, the skill:
+When you ask "audit my dependencies" or "scan this project", the skill:
 
 1. Finds all manifest files in the workspace
 2. Resolves exact installed versions, from lock files when available (including
@@ -42,9 +41,16 @@ After an audit, the skill offers to fix vulnerable packages:
 
 After applying fixes, the skill re-runs the audit to confirm all packages are clean.
 
-## Auto-trigger manifest files
+## Audits that start without a direct request
 
-The skill activates automatically when you open or modify any of these files:
+When you ask your assistant to read or change a manifest file, it can also start
+an audit. The assistant makes this decision, so it is not guaranteed. To be sure,
+ask "audit my dependencies".
+
+The skill does not monitor your files. If you open or change a manifest file in
+your editor, that action alone does not start an audit.
+
+This behaviour applies to these files:
 
 `package.json` · `package-lock.json` · `yarn.lock` · `pnpm-lock.yaml` ·
 `requirements.txt` · `Pipfile` · `pyproject.toml` · `poetry.lock` · `uv.lock` ·
